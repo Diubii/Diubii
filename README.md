@@ -1,4 +1,4 @@
-![GitHub Stats Card](https://ghstats.dev/api/card?username=Diubii&theme=palenight&hide_border=true&hide_title=true&hide=grade%2Cfollowers%2Crepos%2Cactive_day%2Cavg)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Diubii&show_icons=true&include_all_commits=true&theme=noctis_minimus)](https://github-stats-extended.vercel.app/api?username=Diubii&show_icons=true&include_all_commits=true&theme=noctis_minimus)
 <!--
 **Diubii/Diubii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
